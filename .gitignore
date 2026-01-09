@@ -28,3 +28,7 @@ backend/venv/
 backend/.env
 backend/__pycache__/
 backend/*.pyc
+
+# Exclude documentation and cache files
+*.md
+clear-cache.html

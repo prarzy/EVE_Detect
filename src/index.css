@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+/* Add pointer cursor to all interactive elements */
+button:not(:disabled),
+a[href],
+[role="button"],
+label[for],
+input[type="submit"]:not(:disabled),
+input[type="button"]:not(:disabled),
+select,
+[onclick] {
+  cursor: pointer;
+}
