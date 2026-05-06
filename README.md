@@ -1,74 +1,222 @@
-# EVE-Detect: AI-Powered Cancer Risk & Detection Platform
+<div align="center">
 
-EVE-Detect is a full-stack application designed to empower women’s health through early cancer detection support. It features an AI-powered Risk Assessment Assistant (EVE) and specialized image analysis modules for Breast, Cervical, and Lung cancer.
+# 🧬 EVE-Detect  
+### AI-Powered Cancer Risk & Detection Platform
 
----
+*Early detection, accessible intelligence, and real-world impact — built using deep learning and conversational AI.*
 
-## 🚀 Full Project Setup
+<br/>
 
-Follow these steps in order to get the project running on your local machine.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-green.svg)](https://eve-detect.vercel.app/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-violet.svg)](LICENSE)
+[![React](https://img.shields.io/badge/Frontend-React-blue.svg)](https://react.dev/)
+[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-teal.svg)](https://fastapi.tiangolo.com/)
+[![HuggingFace](https://img.shields.io/badge/AI-HuggingFace-yellow.svg)](https://huggingface.co/)
 
-### 1. Prerequisites
-* **Node.js** (v18+) & **Python** (3.9+)
-* **Hugging Face Token**: 
-    * Create a free account at [huggingface.co](https://huggingface.co/).
-    * Go to **Settings > Tokens > New Token**.
-    * Select **Fine-grained**, name it `EVE-Project`, and under "Inference" check **"Make calls to inference providers"**.
+<br/>
 
----
+> **🌐 Live Application:** https://eve-detect.vercel.app/  
 
-### 2. Backend & AI Configuration
-Open your terminal in the `backend/` folder:
-
-1. **Navigate:** `cd backend`
-2. **Create and activate virtual environment:**
-   * Windows: `python -m venv venv` and then `venv\Scripts\activate`
-   * Mac/Linux: `python -m venv venv` and then `source venv/bin/activate`
-3. **Install Python dependencies:**
-   * `pip install -r requirements.txt`
-4. **Set up Environment Variables:**
-   * Create a file named `.env` in the `backend/` folder.
-   * Inside the file, add: `HF_TOKEN=your_token_here_starting_with_hf_`
-5. **Start the FastAPI server:**
-   * `python main.py`
-
-*Backend runs at: http://localhost:8000*
+</div>
 
 ---
 
-### 3. Frontend Configuration
-Open a new terminal window in the root folder:
+## 📌 The Problem
 
-1. **Install Node packages:**
-   * `npm install`
-2. **Start the React development server:**
-   * `npm run dev`
+> *Late detection remains one of the biggest contributors to cancer mortality.*
 
-*Frontend runs at: http://localhost:5173*
+Many individuals lack:
+- Early-stage risk awareness  
+- Accessible screening tools  
+- Personalized guidance  
 
----
-
-## 🤖 EVE AI Assistant Logic
-
-
-
-* **Specialization**: Strictly restricted to Oncology, lifestyle risks, and genetic markers.
-* **Tone**: Empathetically professional and concise (strictly 4-5 lines).
-* **Topic Guardrails**: Automatically refuses non-medical or off-topic queries.
-* **Model**: Utilizes `google/gemma-2-9b-it` for high-accuracy medical reasoning.
+This results in:
+- ❗ Delayed diagnosis  
+- ❗ Reduced survival rates  
+- ❗ Overburdened healthcare systems  
 
 ---
 
-## 📁 Collaboration & Git Rules
+## ✨ What EVE-Detect Does
 
+EVE-Detect is a **full-stack AI system** that combines:
 
+- 🤖 Conversational risk assessment  
+- 🧠 Deep learning–based image analysis  
+- 📊 Actionable health insights  
 
-* **Security**: The `.env` file is ignored. **NEVER** push your `HF_TOKEN` to GitHub.
-* **Dependencies**: 
-    * **Backend**: If you install a new library, run `pip freeze > requirements.txt`.
-* **Node Modules & Venv**: These folders are huge and are excluded from Git. Always run the install commands above after pulling new code.
+It enables users to:
+👉 Understand their cancer risk  
+👉 Analyze medical images  
+👉 Receive structured, guided recommendations  
+
+---
+
+## 🧠 Core Technical Highlights
+
+### 🧬 CNN-Based Image Analysis
+- Utilizes **Convolutional Neural Networks (CNNs)** for medical image classification  
+- Designed for:
+  - Breast cancer detection  
+  - Cervical screening support  
+  - Lung scan analysis  
+- Handles feature extraction automatically from image data  
+- Optimized for pattern recognition in complex biological structures  
+
+---
+
+### 🤖 EVE — AI Risk Assessment Assistant
+- Built using **LLM (Gemma-2-9B-It via Hugging Face)**  
+- Performs:
+  - Symptom-based risk reasoning  
+  - Lifestyle & genetic factor analysis  
+- Includes:
+  - Strict **oncology-only guardrails**  
+  - Controlled response length (4–5 lines)  
+  - Professional, empathetic tone  
+
+---
+
+### 🔗 Full-Stack Integration
+- **Frontend:** React (interactive UI + chat interface)  
+- **Backend:** FastAPI (API orchestration + inference routing)  
+- **AI Layer:**  
+  - LLM for reasoning  
+  - CNN models for detection  
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+graph TD
+
+    subgraph L1["Frontend"]
+        UI[User Interface]
+        CHAT[AI Chat]
+        IMG[Image Upload]
+    end
+
+    subgraph L2["Backend"]
+        API[FastAPI Server]
+        LOGIC[Processing Layer]
+    end
+
+    subgraph L3["AI Models"]
+        LLM[Gemma LLM]
+        CNN[CNN Models]
+    end
+
+    UI --> API
+    CHAT --> LLM
+    IMG --> CNN
+    API --> LOGIC
+    LOGIC --> LLM
+    LOGIC --> CNN
+```
+
+---
+
+## ⚙️ Full Project Setup
+
+### 🔹 Prerequisites
+
+- Node.js (v18+)  
+- Python (3.9+)  
+- Hugging Face Token  
+
+---
+
+### 🔹 Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate environment:
+
+- Windows:
+```bash
+venv\Scripts\activate
+```
+
+- Mac/Linux:
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create `.env`:
+
+```
+HF_TOKEN=your_token_here
+```
+
+Run server:
+
+```bash
+python main.py
+```
+
+📍 Runs at: http://localhost:8000  
+
+---
+
+### 🔹 Frontend Setup
+
+```bash
+npm install
+npm run dev
+```
+
+📍 Runs at: http://localhost:5173  
+
+---
+
+## 📁 Project Structure
+
+```
+EVE-Detect/
+├── frontend/        React UI & Chat Interface
+├── backend/         FastAPI server & AI routing
+├── models/          CNN-based detection models
+├── utils/           Helper functions
+├── docs/            Documentation
+└── README.md
+```
+
+---
+
+## 🔐 Collaboration & Git Rules
+
+- 🚫 Never push `.env` or API tokens  
+- 📦 Update backend deps:
+```bash
+pip freeze > requirements.txt
+```
+- 📁 `node_modules/` and `venv/` are ignored  
 
 ---
 
 ## ⚖️ Medical Disclaimer
-**IMPORTANT:** This platform is a decision-support tool only. It is not intended to replace professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider for medical concerns.
+
+> This platform is a **decision-support tool only** and does not replace professional medical advice, diagnosis, or treatment.
+
+Always consult a qualified healthcare provider.
+
+---
+
+<div align="center">
+
+---
+
+### 💡 EVE-Detect  
+*AI that assists — not replaces — critical healthcare decisions.*
+
+</div>
