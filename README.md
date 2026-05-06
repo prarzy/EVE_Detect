@@ -7,7 +7,6 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-green.svg)](https://eve-detect.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-violet.svg)](LICENSE)
 [![React](https://img.shields.io/badge/Frontend-React-blue.svg)](https://react.dev/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-teal.svg)](https://fastapi.tiangolo.com/)
@@ -15,7 +14,8 @@
 
 <br/>
 
-> **🌐 Live Application:** https://eve-detect.vercel.app/  
+> **🌐 Live Application:** https://eve-detect.vercel.app/
+> > **🎥 Demo Video:** https://youtu.be/04YlsnTeT0s
 
 </div>
 
